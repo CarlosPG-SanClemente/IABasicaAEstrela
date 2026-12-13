@@ -7,23 +7,9 @@ Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemp
 # Título principal
 ## Subtítulo
 
-Texto normal con **negriña** e *cursiva*.
+Modificacións feitas tal e como se pide na tarea.
 
-- Lista 1
-- Lista 2
+- Modificado o tamaño do labirinto xerado a 20 unidades de ancho por 15 de alto. Cunha escala dos cubos de 3.
+- Modificado a posición e orientación da camara para que se vexa mellor o labirinto
 
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+[Ligazón]https://github.com/CarlosPG-SanClemente/IABasicaAEstrela
